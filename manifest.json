@@ -1,16 +1,30 @@
 {
-  "name": "Eromonsele",
+  "name": "Eromonsele Technical Limited",
   "short_name": "Eromonsele",
+  "description": "Electrical, Plumbing, CCTV, Solar, Painting and more. Call Us Today 0803 644 8283",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0A1A33",
-  "theme_color": "#0A1A33",
+  "background_color": "#0A1A4D",
+  "theme_color": "#0A1A4D",
+  "orientation": "portrait",
   "icons": [
     {
-      "src": "logo.png",
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
